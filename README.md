@@ -27,7 +27,7 @@ The gripper consists of several 3D-printed components that work together to crea
 | --------- | -------- | ------- | ----------- |
 | **Track System** | [`gripper_track_12.8.stl`](stls/gripper_track_12.8.stl) | ![](images/gripper_track_12.8.png) | Linear guide track for gripper arm movement |
 | **Gripper Paddles** | [`gripper_paddles.stl`](stls/gripper_paddles.stl) | ![](images/gripper_paddles.png) | Contact surfaces for gripping objects |
-| **Gripper Arm** | [`gripperarm.stl`](stls/gripperarm.stl) | ![](images/gripper_arm.png) | Main actuating arm assembly |
+| **Gripper Arm** | [`gripperarm.stl`](stls/gripperarm.stl) | ![](images/gripperarm.png) | Main actuating arm assembly |
 | **Pulley System** | [`gripper_pulley_display_prep.stl`](stls/gripper_pulley_display_prep.stl) | ![](images/gripper_pulley_display_prep.png) | Belt-driven actuation mechanism |
 | **Motor Mount** | [`gripper_nema_motormount.stl`](stls/gripper_nema_motormount.stl) | ![](images/gripper_nema_motormount.png) | NEMA stepper motor mounting bracket |
 | **Pusher Arms** | [`left_gripper_pusher_longer.stl`](stls/left_gripper_pusher_longer.stl)<br/>[`right_gripper_pusher_longer.stl`](stls/right_gripper_pusher_longer.stl) | ![](images/gripper_pusher_longer.png) | Extended reach pusher mechanisms |
